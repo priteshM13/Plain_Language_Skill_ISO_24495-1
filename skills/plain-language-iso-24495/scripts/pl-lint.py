@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """pl-lint: a small plain language linter. Standard library only, no network.
+Requires Python 3.
 
 It advises. It never blocks: exit code 0 unless the input file is missing.
 Passive voice and hidden verb checks are heuristics: expect false hits and misses.

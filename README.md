@@ -51,7 +51,8 @@ In Claude Code, add the repository as a marketplace, then install the plugin:
 ### By cloning
 
 ```bash
-git clone https://github.com/priteshM13/Plain_Language_Skill_ISO_24495-1 ~/.claude/skills/plain-language-iso-24495
+git clone https://github.com/priteshM13/Plain_Language_Skill_ISO_24495-1
+cp -r Plain_Language_Skill_ISO_24495-1/skills/plain-language-iso-24495 ~/.claude/skills/
 ```
 
 ## Use it
@@ -67,12 +68,12 @@ You get the rewritten text first. Ask for the reasons and you get a list of chan
 
 ## The linter
 
-`scripts/pl-lint.py` is a small helper. It needs Python 3 and nothing else. It does not use the network.
+`skills/plain-language-iso-24495/scripts/pl-lint.py` is a small helper. It needs Python 3 and nothing else. It does not use the network.
 
 ```bash
-python scripts/pl-lint.py my-text.md
-cat my-text.md | python scripts/pl-lint.py
-python scripts/pl-lint.py --self-test
+python skills/plain-language-iso-24495/scripts/pl-lint.py my-text.md
+cat my-text.md | python skills/plain-language-iso-24495/scripts/pl-lint.py
+python skills/plain-language-iso-24495/scripts/pl-lint.py --self-test
 ```
 
 For each sentence, it reports:
@@ -90,12 +91,12 @@ The linter only advises. It exits with code 0 unless the file is missing. The pa
 
 | Path | What it holds |
 |---|---|
-| `SKILL.md` | The skill: workflow, guidelines, when not to simplify |
-| `references/principles-and-guidelines.md` | The four principles in detail, with short examples |
-| `references/checklist.md` | A review checklist, grouped by principle |
-| `references/sources.md` | Public sources and the not-affiliated note |
-| `examples/before-after.md` | Twelve before and after examples |
-| `scripts/pl-lint.py` | The linter |
+| `skills/plain-language-iso-24495/SKILL.md` | The skill: workflow, guidelines, when not to simplify |
+| `skills/plain-language-iso-24495/references/principles-and-guidelines.md` | The four principles in detail, with short examples |
+| `skills/plain-language-iso-24495/references/checklist.md` | A review checklist, grouped by principle |
+| `skills/plain-language-iso-24495/references/sources.md` | Public sources and the not-affiliated note |
+| `skills/plain-language-iso-24495/examples/before-after.md` | Twelve before and after examples |
+| `skills/plain-language-iso-24495/scripts/pl-lint.py` | The linter |
 
 ## Licence
 
@@ -107,5 +108,5 @@ Open an issue or a pull request. Please:
 
 - write in plain language, in your own words
 - do not paste text from the ISO standard or from other copyrighted guides
-- add a source to `references/sources.md` when you use one
-- run `python scripts/pl-lint.py --self-test` before you send a change to the linter
+- add a source to `skills/plain-language-iso-24495/references/sources.md` when you use one
+- run `python skills/plain-language-iso-24495/scripts/pl-lint.py --self-test` before you send a change to the linter
