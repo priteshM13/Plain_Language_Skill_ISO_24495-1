@@ -8,13 +8,13 @@ The skill uses the public structure of the standard (four governing principles: 
 
 ## Sources
 
-- ISO, "ISO 24495-1:2023 Plain language. Part 1: Governing principles and guidelines" (public catalogue page and abstract): https://www.iso.org/standard/78907.html
+- ISO, "ISO 24495-1:2023 Plain language. Part 1: Governing principles and guidelines" (public catalogue page and abstract; the site refuses automated checks, open it in a browser): https://www.iso.org/standard/78907.html
 - ISO Online Browsing Platform, preview of ISO 24495-1:2023 (public preview): https://www.iso.org/obp/ui/en/#iso:std:iso:24495:-1:ed-1:v1:en
 - US Federal Plain Language Guidelines and plainlanguage.gov: https://www.plainlanguage.gov/guidelines/
 - PLAIN, Plain Language Association International: https://plainlanguagenetwork.org/
-- Plain Language Europe: https://www.plainlanguage-europe.eu/ (check the current address)
+- Plain Language Europe (could not be reached when checked on 2026-12-19; search for the current address)
 - Clarity International (association promoting plain legal language): https://www.clarity-international.org/
-- Government of Canada, Canada.ca Content Style Guide: https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/canadian-digital-service/content-style-guide.html
+- Government of Canada, Canada.ca Content Style Guide: https://www.canada.ca/en/treasury-board-secretariat/services/government-communications/canada-content-style-guide.html
 - UK Government, GOV.UK Style Guide and Content design: planning, writing and managing content: https://www.gov.uk/guidance/style-guide and https://www.gov.uk/guidance/content-design
 - W3C Web Accessibility Initiative, "Making content usable for people with cognitive and learning disabilities" (for the accessibility guidance): https://www.w3.org/TR/coga-usable/
 
