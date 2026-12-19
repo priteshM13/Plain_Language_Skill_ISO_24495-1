@@ -1,6 +1,7 @@
 ---
 name: plain-language-iso-24495
 description: "Use when you write or review text for the public or for non-experts: website copy, emails, letters, forms, help pages, notices, error messages, policies, terms. Also use when someone asks you to make text clearer, simpler, shorter or easier to read. It applies the four principles of plain language from ISO 24495-1 (relevant, findable, understandable, usable) and includes a small linter. Not for legal drafting that needs exact wording, poetry or fiction."
+license: MIT
 metadata:
   version: 0.1.0
 ---
