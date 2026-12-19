@@ -1,0 +1,11 @@
+{
+  "name": "plain-language-skill",
+  "description": "The plain-language-iso-24495 skill as a Claude Code plugin",
+  "owner": { "name": "priteshM13" },
+  "plugins": [
+    {
+      "name": "plain-language-iso-24495",
+      "source": "./"
+    }
+  ]
+}

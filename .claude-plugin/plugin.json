@@ -1,0 +1,8 @@
+{
+  "name": "plain-language-iso-24495",
+  "description": "Write and review plain language using the four principles of ISO 24495-1 (not affiliated with ISO)",
+  "version": "0.1.0",
+  "author": { "name": "priteshM13" },
+  "repository": "https://github.com/priteshM13/Plain_Language_Skill_ISO_24495-1",
+  "license": "MIT"
+}
